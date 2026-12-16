@@ -3,14 +3,15 @@ package main
 import "fmt"
 
 func main() {
-	var n, lebar int
-	sempit := 900
+	var n, lebar, sempit int
 
 	fmt.Scan(&n)
 	for i := 1; i <= n; i++ {
 		fmt.Scan(&lebar)
-		if lebar < sempit {
+		if i == 1 || lebar < sempit {
 			sempit = lebar
 		}
 	}
+
+	fmt.Println(sempit)
 }
